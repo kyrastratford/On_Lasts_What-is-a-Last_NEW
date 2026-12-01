@@ -1,17 +1,17 @@
-import React, { Suspense, useMemo } from 'react';
-import { Canvas, useLoader } from '@react-three/fiber';
+import React, { Suspense, useMemo } from "react";
+import { Canvas, useLoader } from "@react-three/fiber";
 import {
   OrbitControls,
   Center,
   ContactShadows,
   Environment,
-} from '@react-three/drei';
-import { STLLoader } from 'three/examples/jsm/loaders/STLLoader';
-import * as THREE from 'three';
-import './styles.css';
+} from "@react-three/drei";
+import { STLLoader } from "three/examples/jsm/loaders/STLLoader";
+import * as THREE from "three";
+import "./styles.css";
 
 const STL_URL =
-  'https://raw.githubusercontent.com/kyrastratford/On_3D-Assets/main/joined_last.stl';
+  "https://raw.githubusercontent.com/kyrastratford/On_3D-Assets/main/joined_last.stl";
 
 // --- 3D STL GEOMETRY & MATERIAL LAYER ---
 const JoinedLastSTLModel = () => {
